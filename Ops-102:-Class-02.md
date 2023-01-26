@@ -1,4 +1,8 @@
-Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
+Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? 
+
+The higher the processor's speed in gigahertz (GHz), the faster it can process data
+
+How many CPU cores does a computer need? It needs about 6 cores
 
 
 
@@ -12,6 +16,6 @@ Support for graphics cards if necessary (PCIe x16 slot)
 
 What are the tradeoffs you’d evaluate while selecting a storage device?
 
-
+You can buy a traditional hard disk drive (HDD), or you can opt for a more expensive solid state drive (SSD) if you want an exceptionally fast drive.
 
 Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
