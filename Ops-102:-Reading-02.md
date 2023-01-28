@@ -21,3 +21,6 @@ You can buy a traditional hard disk drive (HDD), or you can opt for a more expen
 
 + Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 Processor (CPU) Motherboard Storage Drive RAM OS I would explain the importance of the above parts. That they basically determine how good ur computer is.
+
+## Things I want to know more about
++ Can i build a fast computer with only $500
