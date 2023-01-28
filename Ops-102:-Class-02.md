@@ -30,3 +30,10 @@ What are the tradeoffs you’d evaluate while selecting a storage device?
 You can buy a traditional hard disk drive (HDD), or you can opt for a more expensive solid state drive (SSD) if you want an exceptionally fast drive.
 
 Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
+
+Processor (CPU)
+Motherboard 
+Storage Drive 
+RAM
+OS
+I would explain the importance of the above parts. That they basically determine how good ur computer is. 
