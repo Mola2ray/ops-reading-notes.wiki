@@ -2,10 +2,10 @@ Lamin Touray
 25Jan2023
 
 
-#Readings: Build a Computer
+# Readings: Build a Computer
 Below you will find some reading materials and videos that support today’s topic and the upcoming lecture.
 
-##Reading
+## Reading
 [WikiHow - How to Build a PC](https://www.wikihow.com/Build-a-Computer): This is a longer article, so it’s OK to skim this, especially parts of the process you’re already familiar with.
 
 
