@@ -20,3 +20,5 @@
     It does not use 5Ghz 
 + Does the WRT54GL model still get updates from Linksys?
     + Yes it was updated January '16
+### Things I want to know more about
++ How does wifi work?
