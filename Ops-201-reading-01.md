@@ -1,3 +1,5 @@
+
+
 # **Backup Your System**
 
 [How to Use System Restore in Windows](https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131)
@@ -25,17 +27,8 @@ You'll see a small System Restore window that says Preparing to restore your sys
 
 + My previous work 
     +   
-+  **Question 3**
-    +   
-
-+ **Question 4**
-    +    
-
-+ **Question 5**
-    +   
+This compared to my previous work is pretty much the same but this one gives you the option to save and retrieve your your by utilizing the restore point.  
 
     
 ## **Things I want to know more about**
 +   If Mac OS also has the ability to utilize the System Restore like windows does.
-
-
